@@ -141,16 +141,19 @@ Related repositories: [cfbfastR-cfb-raw](https://github.com/sportsdataverse/cfbf
 | `python/scrape_cfb_schedules.py` | Collects a season's schedule |
 | `python/scrape_cfb_json.py` | Collects and processes each game |
 | `python/process_cfb_json.py` | An older script that processed saved games for 2019 to 2021; its paths are fixed and no longer match |
-| `python/cfb_pbp_creation.py` | Builds season play-by-play; not part of the script below |
+| `python/cfb_pbp_creation.py` | An older season play-by-play builder. It reads `pbp_json_final/`, not the `cfb/json/final/` the collector writes, so it needs a repair before it can run |
 | `scripts/daily_cfb_scraper.sh` | Runs the first two, then commits and pushes |
 
 ## **Maintainer setup**
 
 ```sh
+pip install sportsdataverse pandas numpy pyarrow pyreadr tqdm
+git status --short   # must print nothing
 bash scripts/daily_cfb_scraper.sh -s 2022 -e 2022 -r true
 ```
 
-This pulls, collects, commits with the message `CFB Raw Updated (Start: 2022 End: 2022)` and **pushes the branch you
+The script stages everything in the working tree (`git add .`), so an unrelated edit or untracked file would be
+published with the data: start from a clean checkout. It then pulls, collects, commits with the message `CFB Raw Updated (Start: 2022 End: 2022)` and **pushes the branch you
 are on**, so run it from `main`. Other tools read the years out of that message, so keep its form.
 
 ## **The SportsDataverse**
