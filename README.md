@@ -150,8 +150,8 @@ Related repositories: [cfbfastR-cfb-raw](https://github.com/sportsdataverse/cfbf
 bash scripts/daily_cfb_scraper.sh -s 2022 -e 2022 -r true
 ```
 
-This pulls, collects, commits with the message `CFB Raw Updated (Start: 2022 End: 2022)` and **pushes to `main`**. Other
-tools read the years out of that message, so keep its form.
+This pulls, collects, commits with the message `CFB Raw Updated (Start: 2022 End: 2022)` and **pushes the branch you
+are on**, so run it from `main`. Other tools read the years out of that message, so keep its form.
 
 ## **The SportsDataverse**
 
