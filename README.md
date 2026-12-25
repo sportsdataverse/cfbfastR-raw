@@ -122,7 +122,7 @@ hand.
 
 | workflow | schedule | last run |
 |---|---|---|
-| [![cfbfastR_data_trigger.yaml](https://github.com/sportsdataverse/cfbfastR-raw/actions/workflows/cfbfastR_data_trigger.yaml/badge.svg)](https://github.com/sportsdataverse/cfbfastR-raw/actions/workflows/cfbfastR_data_trigger.yaml) | on dispatch | never run |
+| [![cfbfastR_data_trigger.yaml](https://github.com/sportsdataverse/cfbfastR-raw/actions/workflows/cfbfastR_data_trigger.yaml/badge.svg)](https://github.com/sportsdataverse/cfbfastR-raw/actions/workflows/cfbfastR_data_trigger.yaml) | on dispatch | no recent run |
 
 <!-- END GENERATED: status -->
 
